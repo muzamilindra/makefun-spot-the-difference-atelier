@@ -1,0 +1,22 @@
+// Manifest of the ES modules under game/src (reported by the self-test).
+export const SRC_MODULES = [
+  'config.js',
+  'random.js',
+  'paint.js',
+  'scenes.js',
+  'differences.js',
+  'hit.js',
+  'state.js',
+  'effects.js',
+  'render.js',
+  'audio.js',
+  'input.js',
+  'shots.js',
+  'selftest.js',
+  'manifest.js',
+  'main.js',
+  'art/desk.js',
+  'art/market.js',
+  'art/greenhouse.js',
+  'art/lighthouse.js',
+];
